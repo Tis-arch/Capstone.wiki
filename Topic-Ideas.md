@@ -40,6 +40,6 @@ C2 frameworks are one of the most rampant types of attacks executed, which are c
 
 ## Why This?
 
-Helping out smaller organizations is a personal thing I wish to do and something I have experience with from working SoC. I think it would best exercise my research skills as well as my public speaking and professional communication skills, something that I've found the most use of out in the field thus far. As well, it'd help me get into the cycle of the latest and greatest in ransomware threats, which are commonplace in the industry. It would exercise my network and programming skills, though perhaps not as much as the APT topic would. I'd also get to potentially explore endpoint defense systems, even on a lower or nonexistent budget.
+Helping out smaller organizations is a personal thing I wish to do and something I have experience with from working SoC. I think it would best exercise my research skills as well as my public speaking and professional communication skills, something that I've found the most use of out in the field thus far. As well, it'd help me get into the cycle of the latest and greatest in ransomware threats, which are commonplace in the industry. It would exercise my network and programming skills, though perhaps not as much as the APT topic would. I'd also get to potentially explore endpoint defense systems, even on a lower or nonexistent budget. May not seem the most rigorous on the outside looking in, but I plan to go in depth with this topic if chosen.
 
 
