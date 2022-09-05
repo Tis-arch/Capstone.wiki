@@ -1,0 +1,3 @@
+> For both of my ideas, I want to target some aspect of Threat Analysis. It's the area I wish to pursue post-degree because of its ever-evolving landscape, and generally allows me to stretch my current skills in both research and implimentation.
+*  [APT Group Defense](APTGroup.txt) will be a topic that allows me to explore an active APT group or a C2 matrix (Sliver is what I have in mind) and simulate threats they pose, and demonstrate how to properly defend against them.
+*  
