@@ -10,5 +10,7 @@
 
 ### Constraints
 
+### Education
+
 ***
 ## Application (Implementation)
