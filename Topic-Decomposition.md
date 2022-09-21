@@ -5,6 +5,8 @@
 # Ransomware Defense for Small Orgs
 ## Research
 ### Ransomware Methods
+`Infiltration` - Words words
+
 
 ### Ransomware Countermeasures
 
