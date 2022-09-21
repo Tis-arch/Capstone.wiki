@@ -4,5 +4,11 @@
 ***
 # Ransomware Defense for Small Orgs
 ## Research
+### Ransomware Methods
+
+### Ransomware Countermeasures
+
+### Constraints
+
 ***
 ## Application (Implementation)
