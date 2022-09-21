@@ -2,85 +2,35 @@
 
 ### Outline
 ***
-•	Ransomware Defense
+#	Ransomware Defense
 
-–	Application (Implementation)
+##      Research
 
-•	Personnel Guide
+###	Ransomware Methods
 
-–	How to best navigate ransomware attacks
+•	Infiltration
 
-–	How to protect your network from data loss from ransomware
+–	Phishing (spear, SMSishing, Vishing)
 
-–	How to properly advise other employees
+–	Drive-by Downloads
 
-–	Videos?
+•	Evasion
 
-–	Protect network from intrustion
+•	Encryption
 
-•	Training Seminar?
-
-–	Find clients to show to
-
-•	Ask whoever our primary client is (Adam?)
-
-–	Create presentation slides
-
-•	Develop test targets
-
-–	VMWare or Vsphere network (Create this first then duplicate for other attacks instead of reloading snapshots?)
-
-•	Windows or MacOS for end user systems
-
-•	Simple firewall with realistic security controls for small scale
-
-•	Data backup
-
-•	Data redundancy
-
-•	Data recovery
-
-–	“Rogue” Machine
-
-•	Attacks deploy from here
-
-–	Emulate infiltration
-
-•	Detection evasion
-
-–	Find or develop Ransomware deployer program (check github)
-
-•	Crypto wallets? / Prepaid card extortions
-
-•	Command and control center
-
-–	Research
-
-•	Ransomware Methods
-
-–	Inflitration
-
-•	Phishing (spear, SMSishing, Vishing)
-
-•	Drive-by downloads
-
-–	Evasion
-
-–	Encryption
-
-–	Command And Control
+•	Command And Control (C2)
 
 •	HTTP/S
 
 •	Email
 
-–	Extortion
+•	Extortion
 
-•	Cryptocurrency
+–	Cryptocurrency
 
-•	Prepaid cards/vouchers
+–	Prepaid cards/vouchers
 
-•	Ransomware Countermeasures
+–	Ransomware Countermeasures
 
 –	Phishing Email detection
 
@@ -100,11 +50,58 @@
 
 –	Basic security crash course and quiz?
 
-•	SRS flashcards
+-	SRS flashcards
 
 –	Efficient education methods
 
 –	Videos (make or find). Ask client
 
-***
+
+##	Application (Implementation)
+
+###	Personnel Guide
+
+–	How to best navigate ransomware attacks
+
+–	How to protect your network from data loss from ransomware
+
+–	How to properly advise other employees
+
+–	Videos?
+
+–	Protect network from intrusion
+
+###	Training Seminar?
+
+–	Find clients to show to
+
+–	Create presentation slides
+
+###	Develop test targets
+
+•	VMWare or Vsphere network
+
+•	Windows or MacOS for end user systems
+
+•	Simple firewall with realistic security controls for small scale
+
+•	Data backup
+
+•	Data redundancy
+
+•	Data recovery
+
+•	“Rogue” Machine
+
+–	Attacks deploy from here
+
+–	Emulate infiltration
+
+–	Detection evasion
+
+–	Find or develop Ransomware deployer program (check github)
+
+•	Crypto wallets? / Prepaid card extortions
+
+•	Command and control center
 
