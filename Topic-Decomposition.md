@@ -1,0 +1,3 @@
+![Outline](https://cdn.discordapp.com/attachments/1021874957036310559/1022277382612209674/Ransomware_mindmup.png)
+
+### Outline
