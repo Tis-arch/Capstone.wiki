@@ -3,4 +3,6 @@
 ### Outline
 ***
 # Ransomware Defense for Small Orgs
-### Title for node
+## Research
+***
+## Application (Implementation)
