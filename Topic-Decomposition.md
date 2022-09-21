@@ -30,15 +30,15 @@
 
 –	Prepaid cards/vouchers
 
-–	Ransomware Countermeasures
+###	Ransomware Countermeasures
 
-–	Phishing Email detection
+•	Phishing Email detection
 
-–	Recovery
+•	Recovery
 
-–	Redundancy
+•	Redundancy
 
-•	Constraints
+###	Constraints
 
 –	Low Budget
 
@@ -46,15 +46,15 @@
 
 –	Low manpower
 
-•	Education
+###	Education
 
-–	Basic security crash course and quiz?
+•	Basic security crash course and quiz?
 
--	SRS flashcards
+•	SRS flashcards
 
-–	Efficient education methods
+•	Efficient education methods
 
-–	Videos (make or find). Ask client
+•	Videos (make or find). Ask client
 
 
 ##	Application (Implementation)
