@@ -1,5 +1,5 @@
 ![Outline](https://cdn.discordapp.com/attachments/1021874957036310559/1022277382612209674/Ransomware_mindmup.png)
-
+Mindmup: https://app.mindmup.com/map/_free/2022/09/893b3da03a0211eda11a59a67b4d9560
 ### Outline
 ***
 #	Ransomware Defense
