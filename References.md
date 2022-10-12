@@ -14,3 +14,5 @@
 || Primer on ransomware | 
 |7| [Ransomware: Defending against digital extortion](https://learning.oreilly.com/library/view/ransomware/9781491967874/)  | 
 || Checking for more advanced information  | 
+|8| [An Overview of Ransomware in the Windows Platform](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/csci/2017/2652a612/17D45WrVg4d) |
+|| Overview of detection and prevention techniques on the Windows platform | 
