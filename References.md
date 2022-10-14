@@ -16,3 +16,5 @@
 || Checking for more advanced information  | 
 |8| [An Overview of Ransomware in the Windows Platform](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/csci/2017/2652a612/17D45WrVg4d) |
 || Overview of detection and prevention techniques on the Windows platform | 
+|9| [Ransomware Simulator analysis](https://www.paloaltonetworks.com/blog/security-operations/ransomware-simulators-reality-or-a-bluff/)
+|| Comparison of free ransomware simulators |
