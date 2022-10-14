@@ -6,8 +6,8 @@ Lorem Ipsum
 
 ## Objectives
 
-# Basic VM environment set up
+### Basic VM environment set up
 
-# Defanged Ransomware
+### Defanged Ransomware
 
-# Meet with client(s)/partners
+### Meet with client(s)/partners
