@@ -1,6 +1,6 @@
 # Design Project 2 - Ransomware part 2
 
-> We will stick with ransomware defense and will focus on the written materials and implementing the defense
+> We will stick with ransomware defense and will focus on the written materials and implementing the defense, kicking this into higher gear than our last objective.
 
 ## Project Information
 
