@@ -6,7 +6,7 @@
 || Get an idea of ransomware from the offense side  | 
 |3| [The state of ransomware. Trends and mitigation techniques](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/ewdts/2017/08110056/12OmNzw8j2w) | 
 || See how ransomware and mitigation strategies have developed | 
-|4| [Phishing Email Detection Using Persuasion Cues](https://www-computer-org.cobalt.champlain.edu/csdl/journal/tq/2022/02/09565347/1xx8eOVja6I)  | 
+|4| [Training Methods for Phishing Detection](https://learning-oreilly-com.cobalt.champlain.edu/library/view/phishing-and-communication/9781484277447/html/512923_1_En_7_Chapter.xhtml)  | 
 || Information on phishing detection  | 
 |5| [An Investigation on Wannacry Ransomware and its Detection](https://www-computer-org.cobalt.champlain.edu/csdl/proceedings-article/iscc/2018/08538354/17D45Xq6dBp)  | 
 || See how a previous ransomware was detected  | 
