@@ -9,6 +9,9 @@ The solution to these problems are constantly discussed by researchers around th
 
 ### Sources
 Andrae, Anders, and Tomas Edler. “On Global Electricity Usage of Communication Technology: Trends to 2030.” Challenges, vol. 6, no. 1, 2015, pp. 117–157., https://doi.org/10.3390/challe6010117. 
+
 Arnold, Chris. “Computer Energy Waste a Major Cause of Pollution.” NPR, NPR, 17 June 2004, https://www.npr.org/2004/06/17/1960428/computer-energy-waste-a-major-cause-of-pollution. 
+
 Brumfiel, Geoff. “The World Is Constantly Running out of Helium. Here's Why It Matters.” NPR, NPR, 8 Nov. 2019, https://www.npr.org/2019/11/01/775554343/the-world-is-constantly-running-out-of-helium-heres-why-it-matters. 
+
 Jones, Nicola. “How to Stop Data Centres from Gobbling up the World's Electricity.” Nature News, Nature Publishing Group, 12 Sept. 2018, https://www.nature.com/articles/d41586-018-06610-y. 
