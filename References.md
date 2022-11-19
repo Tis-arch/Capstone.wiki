@@ -18,3 +18,9 @@
 || Overview of detection and prevention techniques on the Windows platform | 
 |9| [Ransomware Simulator analysis](https://www.paloaltonetworks.com/blog/security-operations/ransomware-simulators-reality-or-a-bluff/)
 || Comparison of free ransomware simulators |
+|10| [Macrium Reflect backup](https://www.macrium.com/cloning-a-disk-with-macrium-reflect-v8?category=)
+|| Macrium Reflect backup |
+|11| [Macrium Reflect Restore](https://reflect.macrium.com/help/v5/how_to/restore/restore_disks_and_partitions.htm)
+|| Macrium Reflect Restore|
+|12| [Macrium Reflect 3-2-1](https://www.macrium.com/how-to-implement-the-3-2-1-backup-strategy)
+|| Macrium Reflect 3-2-1 Implementation|
