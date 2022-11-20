@@ -38,4 +38,4 @@ This objective was put on hold due to time constraints as it is not necessarily 
 The remaining documents on the references section were read.
 
 ### Data Recovery/Redundancy
-Information was gathered to be implemented in the user guides and...
+Information was gathered to be implemented in the user guides
