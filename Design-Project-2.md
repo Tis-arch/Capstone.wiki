@@ -13,4 +13,6 @@ Aside from some bumps, we've gotten our objectives completed.
 
 ## The Bumps
 
-We were ghosted by our partners. We sent in our questions and contacted them, but didn't get a response from them during the entire duration of the sprint, leaving us to develop everything with only our personal research to bolster us.
+We were ghosted by our partners. We sent in our questions and contacted them, but didn't get a response from them during the entire duration of the sprint, leaving us to develop everything with only our personal research to bolster us. As well, a workshop that would have helped us further understand the ins and outs of ransomware that we planned to add to our project for demonstration purposes was cancelled and pushed to an unknown date.
+
+To rectify these, we plan to meet with faculty members to either establish another or to get more sturdy direction for the grander implementation process. Our bases are loaded, nonetheless, and we are prepared to keep going.
