@@ -29,7 +29,7 @@ Research was done on cheap/free backup software. Plans were created and added to
 After research into ransomware was completed, two documents were created to address different audiences within in organization. One document is for the technical staff and has more technical information so that best practices can be implemented in their organizations. The other document is for the non-technical user (e.g. secretary) and it contains basic information on the threat of ransomware and basic practices that will help the user navigate any potential threats.
 
 ### Reach out to Partners
-Lorem Ipsum
+As mentioned previously, this objective, while technically complete as we successfully reached out, cannot go any further at the current time due to lack of response from the relevant parties.
 
 ### Teaching Materials
 This objective was put on hold due to time constraints as it is not necessarily one of the most essential parts of the project. The idea was to create flashcards and slideshows to help users remember basic security concepts to help them deal with ransomware threats.
