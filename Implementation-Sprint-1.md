@@ -10,3 +10,10 @@ During this sprint, we are hoping to get the baseline for the next parts of our 
 * Look into Canvas course creation
 
 # Discrete Tasks
+
+* Bryan will contact Joe to work on establishing a connection with an IR org
+* John will contact own connections to get in touch with an org
+* John will go through the created guides and add any information that needs to be added. Bryan will review the revision and make any edits as necessary for clarity and stylization. After changes are made, John and Bryan will read through the guide to ensure quality.
+* John will look into the creation of ransomware using the SEC-440 module. Ransomware will be used to create a realistic ransomware attack scenario. This will be used in conjunction with previously used software to demonstrate vulnerabilities and the protection of systems. 
+* Bryan will look into the creation of a Canvas course for the purposes of employee training. 
+* John and Bryan will create a demo video showing off all progress made during Sprint 1. 
