@@ -1,0 +1,3 @@
+## Week 02:
+
+So far we've been trying to pick up where we've been ghosted. We reached out to our contacts in an IR organization, and so far I've been beginning my process of refining our white paper guides and making a ransomware simulation. We're going from using the sim we had to using real ransomware instead, as it provided a more realistic scenario than just scanning for vulnerabilities, though we'll likely keep it in somehow.
