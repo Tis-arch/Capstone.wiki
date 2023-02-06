@@ -4,4 +4,4 @@ One of the tasks I worked on this week was to reach out to Joe for help with fin
 
 ### Week 3: 
 
-Words
+For this week, I created a Canvas account and began working on a skeleton for a ransomware course. I am still deciding on what exactly will be covered in the course but I plan on basing it off of our guides. I also had a chat with John to update each other on our progress. For the next week, I plan on continuing work on the course and revising the guides before finally making the demo.
