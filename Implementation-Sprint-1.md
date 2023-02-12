@@ -17,3 +17,7 @@ During this sprint, we are hoping to get the baseline for the next parts of our 
 * John will look into the creation of ransomware using the SEC-440 module. Ransomware will be used to create a realistic ransomware attack scenario. This will be used in conjunction with previously used software to demonstrate vulnerabilities and the protection of systems. 
 * Bryan will look into the creation of a Canvas course for the purposes of employee training. 
 * John and Bryan will create a demo video showing off all progress made during Sprint 1. 
+
+# Board link
+
+https://github.com/users/Tis-arch/projects/2
