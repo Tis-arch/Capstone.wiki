@@ -5,3 +5,12 @@ One of the tasks I worked on this week was to reach out to Joe for help with fin
 ### Week 3: 
 
 For this week, I created a Canvas account and began working on a skeleton for a ransomware course. I am still deciding on what exactly will be covered in the course but I plan on basing it off of our guides. I also had a chat with John to update each other on our progress. For the next week, I plan on continuing work on the course and revising the guides before finally making the demo.
+
+### Week 4:
+
+For this week we met with our advisor to show off our progress and discuss our plans moving forward. I met with my project partner to create the video demo for sprint 1. I plan on continuing work for our ransomware that was created in 440 and I plan on working on our Canvas course. For the Canvas course, I am considering using materials/information from BleepingComputer to get a sense of what I should be covering in the course and how it should be taught. I will also take a look around at some other security courses along with our created documents and research for inspiration.
+
+***
+
+## Sprint 2
+
