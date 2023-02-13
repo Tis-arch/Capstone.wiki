@@ -18,7 +18,13 @@ Work on the guides will continue, though not as a **primary** focus as part of t
 
 # Discrete Tasks
 
+* John will neuter the ransomware code.
 
+* 
+
+* 
+
+* John and Bryan will create a demo video showing off all progress made during Sprint 2.
 
 # Board link
 
