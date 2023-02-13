@@ -16,13 +16,17 @@ With the VMs we already have, we will be implementing security controls and crea
 
 Work on the guides will continue, though not as a **primary** focus as part of this sprint.
 
+## Wazuh
+
+Wazuh will be tested and installed onto the environment to use for monitoring and to test if Wazuh will pick up on ransomware movements.
+
 # Discrete Tasks
 
 * John will neuter the ransomware code.
 
-* 
+* Bryan and John will create copies of the machines with and without the defenses
 
-* 
+* Bryan will install and test Wazuh for detection of ransomware movements
 
 * John and Bryan will create a demo video showing off all progress made during Sprint 2.
 
