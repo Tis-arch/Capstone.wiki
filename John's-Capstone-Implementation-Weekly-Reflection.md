@@ -10,3 +10,4 @@ The research portions so far have played to my strengths, and the guide has been
 
 ## Week 04: End of Sprint 1
 
+We primarily worked on the same things as last week, we finished on creating the ransomware. I also added a bit more to the sysadmin guide as we've worked, and been planning out Sprint 2. We're on track to something great, I'd say.
