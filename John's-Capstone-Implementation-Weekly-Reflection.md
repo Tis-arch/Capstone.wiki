@@ -12,6 +12,6 @@ The research portions so far have played to my strengths, and the guide has been
 
 We primarily worked on the same things as last week, we finished on creating the ransomware. I also added a bit more to the sysadmin guide as we've worked, and been planning out Sprint 2. We're on track to something great, I'd say.
 
-Week 05:
+##vWeek 05:
 
 Starting sprint 2, and working primarily on neutering the ransomware code. It's not too hard to implement a timed file decrypt, though I'm also debating if a graphical interface needs to be added. I don't sure if it's fully possible to have one that's so user friendly that you can just click buttons to test things out with Python, but it may be worth the shot, so I'm looking into it next week. Aside from that, I've been looking into the defense creation portion with some research as well, shouldn't be bad with the proper documentation.
