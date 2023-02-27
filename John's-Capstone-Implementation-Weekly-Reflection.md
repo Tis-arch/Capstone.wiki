@@ -15,3 +15,7 @@ We primarily worked on the same things as last week, we finished on creating the
 ## Week 05:
 
 Starting sprint 2, and working primarily on neutering the ransomware code. It's not too hard to implement a timed file decrypt, though I'm also debating if a graphical interface needs to be added. I don't sure if it's fully possible to have one that's so user friendly that you can just click buttons to test things out with Python, but it may be worth the shot, so I'm looking into it next week. Aside from that, I've been looking into the defense creation portion with some research as well, shouldn't be bad with the proper documentation.
+
+## Week 06:
+
+A week that's been a bit of a slow one for me, working more on the ransomware code and guides. I'm unsure of what more to do for neutering aside from giving them control of the files targeted, or just creating the ones needed, so I'm going to let sleeping dogs lie once I'm done with the current iteration and help with Wazuh more.
