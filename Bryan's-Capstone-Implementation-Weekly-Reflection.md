@@ -17,3 +17,7 @@ For this week we met with our advisor to show off our progress and discuss our p
 ### Week 5:
 
 I began work on the Wazuh install and testing. I made a new CentOS box and installed the Wazuh components to run Wazuh since I cannot run it on our current Windows server. To test the alerts, I plan on running the ransomware simulator and our own ransomware. I will have to update the network diagram to include the CentOS box.
+
+### Week 6:
+
+I ran into some issues with the Wazuh dashboard and I ended up reinstalling Wazuh once more to get a fresh start for it. I also began working on getting Wazuh to create alerts for ransomware movements according to a blog post on their site. During this last week, I will go over changes made to our guides and work on our VM sets.
