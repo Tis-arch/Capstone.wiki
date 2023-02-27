@@ -20,4 +20,4 @@ I began work on the Wazuh install and testing. I made a new CentOS box and insta
 
 ### Week 6:
 
-I ran into some issues with the Wazuh dashboard and I ended up reinstalling Wazuh once more to get a fresh start for it. I also began working on getting Wazuh to create alerts for ransomware movements according to a blog post on their site. During this last week, I will go over changes made to our guides and work on our VM sets.
+I ran into some issues with the Wazuh dashboard and I ended up reinstalling Wazuh once more to get a fresh start for it. I also began working on getting Wazuh to create alerts for ransomware movements according to a blog post on their site. During week 7, I will go over changes made to our guides and work on our VM sets.
