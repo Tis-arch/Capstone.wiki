@@ -21,3 +21,7 @@ I began work on the Wazuh install and testing. I made a new CentOS box and insta
 ### Week 6:
 
 I ran into some issues with the Wazuh dashboard and I ended up reinstalling Wazuh once more to get a fresh start for it. I also began working on getting Wazuh to create alerts for ransomware movements according to a blog post on their site. During week 7, I will go over changes made to our guides and work on our VM sets.
+
+### Week 7:
+
+This week I met with my partner to give an update on our sprint to our advisor and we created the video demonstration for sprint 2. We also briefly covered our plans for sprint 3 and have began thinking about fleshing out our tasks. We plan on completing our teaching related material this upcoming sprint and we have a lead to who will test out our course.
