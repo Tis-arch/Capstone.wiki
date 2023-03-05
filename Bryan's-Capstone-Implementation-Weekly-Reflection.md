@@ -25,3 +25,10 @@ I ran into some issues with the Wazuh dashboard and I ended up reinstalling Wazu
 ### Week 7:
 
 This week I met with my partner to give an update on our sprint to our advisor and we created the video demonstration for sprint 2. We also briefly covered our plans for sprint 3 and have began thinking about fleshing out our tasks. We plan on completing our teaching related material this upcoming sprint and we have a lead to who will test out our course.
+
+***
+## Sprint 3
+
+### Week 8:
+
+asedf
