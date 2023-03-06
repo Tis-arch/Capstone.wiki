@@ -12,6 +12,10 @@ Now an overarching goal as content evolves, there's always something new to add 
 
 The skeleton of the canvas course is present, what remains is filling it in. We will be using content from the guides as well as any simulations and demonstrations we have or plan to create. Ranging from demonstrating what we have to talking about the finer points of the hot topics of Ransomware response, we also plan to create videos to assist with the teaching materials to round out the course content.
 
+## Testers
+
+At the end of Sprint Two, we reached out to Champlain professors to help test our material with students. Responses will be monitored for quality control purposes to make the best course possible.
+
 
 # Discrete Tasks
 
