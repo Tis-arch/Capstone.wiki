@@ -1,18 +1,25 @@
 # Deliverable Statement
 
-This sprint will focus entirely on creating and refining the canvas course and its materials.
+This sprint will focus entirely on creating and refining the canvas course and its materials. The course is aimed to be easy entry.
 
 # Objectives
 
-## 
+## Polishing Guides
+
+Now an overarching goal as content evolves, there's always something new to add and account for to create in depth guides.
+
+## Create Teaching Materials
+
+Ranging from demonstrating what we have to talking about the finer points of the hot topics of Ransomware response, we also plan to create videos to assist with the teaching materials to round out the course content.
+
 
 # Discrete Tasks
 
-* John will neuter the ransomware code.
+* John will further polish existing guide material
 
-* Bryan and John will create copies of the machines with and without the defenses
+* 
 
-* Bryan will install and test Wazuh for detection of ransomware movements
+* 
 
 * John and Bryan will create a demo video showing off all progress made during Sprint 3.
 
