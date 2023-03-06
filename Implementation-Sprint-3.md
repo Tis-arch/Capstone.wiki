@@ -17,9 +17,13 @@ The skeleton of the canvas course is present, what remains is filling it in. We 
 
 * John will further polish existing guide material
 
-* 
+* Bryan will finalize the Canvas course modules
 
-* 
+* John and Bryan will create educational videos on topics covered in the Canvas module
+
+* John and Bryan will create supplementary educational materials to go along the Canvas course
+
+* John will send the finalized Canvas course and materials to testers
 
 * John and Bryan will create a demo video showing off all progress made during Sprint 3.
 
