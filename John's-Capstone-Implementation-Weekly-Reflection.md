@@ -19,3 +19,7 @@ Starting sprint 2, and working primarily on neutering the ransomware code. It's 
 ## Week 06:
 
 A week that's been a bit of a slow one for me, working more on the ransomware code and guides. I'm unsure of what more to do for neutering aside from giving them control of the files targeted, or just creating the ones needed, so I'm going to let sleeping dogs lie once I'm done with the current iteration and help with Wazuh more.
+
+## Week 07: End of Sprint 2
+
+This week was mostly working on the demo and wrapping things up properly on sprint 2, as well as planning in the case of trouble on sprint 3 and reaching out to professors. I've reached out to two, and both are good with using the course material we are developing for sprint 3 and 4. We have the structure made on canvas and are ready to insert information, as well as creating videos for the topics. Sprint 2 has mostly gone smoothly, though we didn't have time for one of the objectives. As well, updating the guides has become an **all** goal as we come across more that proves relevant to the subject.
