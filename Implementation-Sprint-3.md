@@ -1,6 +1,6 @@
 # Deliverable Statement
 
-This sprint will focus entirely on creating and refining the canvas course and its materials. The course is aimed to be easy entry.
+This sprint will focus entirely on creating and refining the canvas course and its materials. The course is aimed to be easy to enter and engage with and to provide a robust experience.
 
 # Objectives
 
