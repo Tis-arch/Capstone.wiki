@@ -31,4 +31,4 @@ This week I met with my partner to give an update on our sprint to our advisor a
 
 ### Week 8:
 
-asedf
+This week I did not do much outside of the housekeeping work at the beginning of the sprint. As for the little I did, I researched some ransomware educational material and educational material in general. Next week, I will pick up the pace and spend plenty of time working on the course material.
