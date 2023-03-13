@@ -23,3 +23,7 @@ A week that's been a bit of a slow one for me, working more on the ransomware co
 ## Week 07: End of Sprint 2
 
 This week was mostly working on the demo and wrapping things up properly on sprint 2, as well as planning in the case of trouble on sprint 3 and reaching out to professors. I've reached out to two, and both are good with using the course material we are developing for sprint 3 and 4. We have the structure made on canvas and are ready to insert information, as well as creating videos for the topics. Sprint 2 has mostly gone smoothly, though we didn't have time for one of the objectives. As well, updating the guides has become an **all** goal as we come across more that proves relevant to the subject.
+
+## Week 08:
+
+On my end I was mostly planning on what exactly the videos should be *about* and what I can grab to use for the course from the guide. I personally decided on having videos that display (via a whiteboard or screen capture) how ransomware works for the lay audience, and what they can do to protect themselves, as well as the company in the case that they or someone they know is hit.
