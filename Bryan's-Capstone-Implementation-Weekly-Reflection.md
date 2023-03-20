@@ -32,3 +32,7 @@ This week I met with my partner to give an update on our sprint to our advisor a
 ### Week 8:
 
 This week I did not do much outside of the housekeeping work at the beginning of the sprint. As for the little I did, I researched some ransomware educational material and educational material in general. Next week, I will pick up the pace and spend plenty of time working on the course material.
+
+### Week 9:
+
+For this week I focused on creating actual materials for the course. I made some reading based assignments, discussion assignments, and a quiz. I still have to organize and integrate any of the video based lectures we make, but we have at least a good base for what we will teach in our short course. For the next week we will have to go over all of the material collected and organize/refine it for presentation to our testing class.
