@@ -36,3 +36,7 @@ This week I did not do much outside of the housekeeping work at the beginning of
 ### Week 9:
 
 For this week I focused on creating actual materials for the course. I made some reading based assignments, discussion assignments, and a quiz. I still have to organize and integrate any of the video based lectures we make, but we have at least a good base for what we will teach in our short course. For the next week we will have to go over all of the material collected and organize/refine it for presentation to our testing class.
+
+### Week 10:
+
+For this week I focused on polishing up the course and adding more materials before the course is sent to professors. I also attended the sprint update meeting this week. For next week, I plan on further refining and adding course materials based on feedback from professors.
