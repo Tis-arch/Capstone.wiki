@@ -27,3 +27,11 @@ This week was mostly working on the demo and wrapping things up properly on spri
 ## Week 08:
 
 On my end I was mostly planning on what exactly the videos should be *about* and what I can grab to use for the course from the guide. I personally decided on having videos that display (via a whiteboard or screen capture) how ransomware works for the lay audience, and what they can do to protect themselves, as well as the company in the case that they or someone they know is hit.
+
+## Week 09:
+
+We've been hard at work on the assignments and course structure. Not much more to report per se, helped beef up a bunch of readings Brian added and made assignments of my own with enough depth to make sure everything is sound.
+
+## Week 10: 
+
+This week went a bit slower than the past two, mostly comprising of polishing the course, removing the placeholder text and sending it to our partner professors for testing. The course has been approved, though we still need to consolidate a bit to make sure that we have enough time for testing.
