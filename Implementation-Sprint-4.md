@@ -13,11 +13,11 @@ Work on the guides will continue, though not as a **primary** focus as part of t
 
 Implement changes based on feedback from testers and polishing material already made.
 
-## asdf
 
 # Discrete Tasks
-
-## Polishing Course
+* Bryan and John will implement changes based on feedback to the course
+* Bryan and John will polish guides
+* John will be in contact with testers to gather feedback
 
 
 # Board link
