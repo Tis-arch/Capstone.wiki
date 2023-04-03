@@ -18,7 +18,8 @@ Implement changes based on feedback from testers and polishing material already 
 * Bryan and John will implement changes based on feedback to the course
 * Bryan and John will polish guides
 * John will be in contact with testers to gather feedback
-
+* Bryan and John will present work at capstone conf
+* Bryan and John will create a slideshow for final capstone presentation
 
 # Board link
 
