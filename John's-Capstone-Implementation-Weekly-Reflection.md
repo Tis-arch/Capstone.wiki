@@ -35,3 +35,7 @@ We've been hard at work on the assignments and course structure. Not much more t
 ## Week 10: 
 
 This week went a bit slower than the past two, mostly comprising of polishing the course, removing the placeholder text and sending it to our partner professors for testing. The course has been approved, though we still need to consolidate a bit to make sure that we have enough time for testing.
+
+## Final Reflection:
+
+Due to scheduling conflicts, we haven't gotten much testing in from students. That and out of the people we invited before the convivium, only one responded with full intent to assign the test module. The project, in my eyes, is in a state we can consider complete within the scope of the project. I do feel that it can be improved with more modules or even more refinement, but there's a lot there and we got a considerable amount of kudos from everyone who came by to check it out. I'd consider the project a success.
